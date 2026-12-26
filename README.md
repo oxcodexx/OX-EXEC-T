@@ -1,40 +1,47 @@
-&#x20;\<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=venom&height=220&text=OX-EXEC-T&fontSize=65&fontColor=ffffff&stroke=8A63D2&strokeWidth=1&animation=fadeIn&desc=TRACK%20%2F%20INSPECT%20%2F%20UNDERSTAND&descSize=15&descAlignY=72&color=0:09090b,50:171329,100:09090b](https://capsule-render.vercel.app/api?type=venom\&height=220\&text=OX-EXEC-T\&fontSize=65\&fontColor=ffffff\&stroke=8A63D2\&strokeWidth=1\&animation=fadeIn\&desc=TRACK%20%2F%20INSPECT%20%2F%20UNDERSTAND\&descSize=15\&descAlignY=72\&color=0:09090b,50:171329,100:09090b)" width="100%" />
+
+ <div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=venom&height=220&text=OX-EXEC-T&fontSize=65&fontColor=ffffff&stroke=8A63D2&strokeWidth=1&animation=fadeIn&desc=TRACK%20%2F%20INSPECT%20%2F%20UNDERSTAND&descSize=15&descAlignY=72&color=0:09090b,50:171329,100:09090b" width="100%" />
 
 ### Python Execution Tracking & Inspection Tool
 
 **See what happens between `python script.py` and its output.**
 
-\<p>
-&#x20; \<a href="[https://github.com/oxcodexx/OX-EXEC-T](https://github.com/oxcodexx/OX-EXEC-T)">
-&#x20;   \<img src="[https://img.shields.io/badge/EXPLORE-REPOSITORY-8A63D2?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/EXPLORE-REPOSITORY-8A63D2?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/oxcodexx/OX-EXEC-T/issues](https://github.com/oxcodexx/OX-EXEC-T/issues)">
-&#x20;   \<img src="[https://img.shields.io/badge/REPORT-ISSUE-303030?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/REPORT-ISSUE-303030?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="LICENSE">
-&#x20;   \<img src="[https://img.shields.io/badge/LICENSE-MIT-303030?style=for-the-badge](https://img.shields.io/badge/LICENSE-MIT-303030?style=for-the-badge)" />
-&#x20; \</a>
-\</p>
+<br>
 
-\<img src="[https://img.shields.io/badge/PYTHON-3.12%2B-3776AB?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/PYTHON-3.12%2B-3776AB?style=flat-square\&logo=python\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/DEPENDENCIES-STANDARD%20LIBRARY-7057ff?style=flat-square](https://img.shields.io/badge/DEPENDENCIES-STANDARD%20LIBRARY-7057ff?style=flat-square)" />
-\<img src="[https://img.shields.io/badge/PLATFORM-CROSS--PLATFORM-555555?style=flat-square](https://img.shields.io/badge/PLATFORM-CROSS--PLATFORM-555555?style=flat-square)" />
+<a href="https://github.com/oxcodexx/OX-EXEC-T">
+  <img src="https://img.shields.io/badge/EXPLORE-REPOSITORY-8A63D2?style=for-the-badge&logo=github&logoColor=white" alt="Explore Repository">
+</a>
+<a href="https://github.com/oxcodexx/OX-EXEC-T/issues">
+  <img src="https://img.shields.io/badge/REPORT-ISSUE-303030?style=for-the-badge&logo=github&logoColor=white" alt="Report Issue">
+</a>
+<a href="LICENSE">
+  <img src="https://img.shields.io/badge/LICENSE-MIT-303030?style=for-the-badge" alt="MIT License">
+</a>
 
-\<br />
+<br><br>
 
-[Quick Start](#quick-start) · [Usage](#usage) · [How It Works](#how-it-works) · [Limitations](#limitations)
+<img src="https://img.shields.io/badge/PYTHON-3.12%2B-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python 3.12+">
+<img src="https://img.shields.io/badge/DEPENDENCIES-STANDARD%20LIBRARY-7057ff?style=flat-square" alt="Standard Library">
+<img src="https://img.shields.io/badge/PLATFORM-CROSS--PLATFORM-555555?style=flat-square" alt="Cross Platform">
 
-\<br />
+<br><br>
+
+<a href="#quick-start">Quick Start</a> ·
+<a href="#usage">Usage</a> ·
+<a href="#how-it-works">How It Works</a> ·
+<a href="#limitations">Limitations</a>
+
+<br><br>
 
 *Understand what happens beyond the output.*
 
-\</div>
+</div>
 
 ---
 
-## The idea
+## The Idea
 
 A program's output tells you what it produced. It doesn't necessarily tell you how it got there.
 
@@ -46,7 +53,7 @@ No external tracing library. No complicated setup.
 
 ## Sample Report
 
-Here's an illustrative example of the kind of information an execution record can contain:
+The following is an illustrative example of the recorded information:
 
 ```text
 OX-EXEC-T | Execution History
@@ -84,9 +91,7 @@ Depth: 0
 Returned: 30
 ```
 
-The actual report contains additional events and depends on the code being executed.
-
----
+The actual report contains additional events and depends on the executed code.
 
 ## Features
 
@@ -98,6 +103,8 @@ The actual report contains additional events and depends on the code being execu
 - **Project Tracking** — Follow project-local Python modules that execute during a run.
 - **Text Reports** — Save execution history in `.txt` files.
 - **CLI Interface** — Run scripts and project directories from the terminal.
+
+---
 
 ## Quick Start
 
@@ -125,7 +132,7 @@ python -m pip install .
 
 **With a virtual environment (recommended)**
 
-Linux / macOS / Termux:
+Linux, macOS and Termux:
 
 ```bash
 python3 -m venv .venv
@@ -133,7 +140,7 @@ source .venv/bin/activate
 python -m pip install .
 ```
 
-Windows — PowerShell:
+Windows PowerShell:
 
 ```powershell
 py -m venv .venv
@@ -141,41 +148,33 @@ py -m venv .venv
 python -m pip install .
 ```
 
-If PowerShell blocks activation, use Command Prompt:
+Windows Command Prompt:
 
 ```cmd
+py -m venv .venv
 .venv\Scripts\activate.bat
+python -m pip install .
 ```
 
-### Platform notes
+### Platform Notes
 
-\<details> \<summary>\<strong>Windows\</strong>\</summary>
+<details>
+<summary><strong>Windows</strong></summary>
 
-Check Python:
+Check your Python installation:
 
 ```powershell
 py --version
 ```
 
-Use `py` instead of `python3` when creating the environment if that is your installed Python launcher.
+Use `py` to select your installed Python version.
 
-\</details>
+If PowerShell blocks virtual environment activation, use Command Prompt or configure your PowerShell execution policy appropriately.
 
-\<details>
-\<summary>\<strong>Linux\</strong>\</summary>
+</details>
 
-Check Python:
-
-```bash
-python3 --version
-```
-
-Some distributions protect their system Python environment from global pip installations. If you encounter an externally-managed-environment error, use the virtual environment method.
-
-\</details>
-
-\<details>
-\<summary>\<strong>macOS\</strong>\</summary>
+<details>
+<summary><strong>Linux</strong></summary>
 
 Check Python:
 
@@ -183,12 +182,25 @@ Check Python:
 python3 --version
 ```
 
-If Python is not installed, install a supported Python version first, then follow the common installation instructions.
+On distributions that restrict system-wide pip installations, use a virtual environment instead of installing into the system Python.
 
-\</details>
+</details>
 
-\<details>
-\<summary>\<strong>Android — Termux\</strong>\</summary>
+<details>
+<summary><strong>macOS</strong></summary>
+
+Check Python:
+
+```bash
+python3 --version
+```
+
+If Python is not installed, install a supported Python version before proceeding.
+
+</details>
+
+<details>
+<summary><strong>Android — Termux</strong></summary>
 
 Install Python and Git:
 
@@ -199,13 +211,13 @@ pkg install python git
 
 Then follow the common clone and installation instructions.
 
-\</details>
+</details>
 
 ---
 
 ## Usage
 
-### Track a single file
+### Track a Single File
 
 ```bash
 python -m ox_exec_t.main sample.py
@@ -213,7 +225,7 @@ python -m ox_exec_t.main sample.py
 
 Replace `sample.py` with the path to your Python script.
 
-### Track a project directory
+### Track a Project Directory
 
 For projects containing multiple Python files, provide the project directory and its entry file.
 
@@ -237,7 +249,7 @@ The specified entry file is executed. Project-local Python files that actually e
 
 OX-EXEC-T does not independently execute every `.py` file in the directory.
 
-### CLI help
+### CLI Help
 
 ```bash
 python -m ox_exec_t.main --help
@@ -245,11 +257,11 @@ python -m ox_exec_t.main --help
 
 ### Arguments
 
-| Argument       | Description                             |
-| -------------- | --------------------------------------- |
-| `PATH`         | Python file or project directory        |
+| Argument | Description |
+|---|---|
+| `PATH` | Python file or project directory |
 | `--entry FILE` | Entry file inside the project directory |
-| `-h, --help`   | Display help information                |
+| `-h, --help` | Display help information |
 
 ## Execution Reports
 
@@ -276,27 +288,27 @@ Python provides tracing hooks that allow a program to observe execution events a
 ### Architecture
 
 ```text
-                 main.py
-                    |
-                    v
-              track_file()
-                    |
-                    v
-                tracker.py
-                    |
+              main.py
+                 |
+                 v
+             track_file()
+                 |
+                 v
+             tracker.py
+                 |
              sys.settrace()
-                    |
-                    v
-             Execution Events
-                    |
-                    v
-               history[]
-                    |
-                    v
-               recorder.py
-                    |
-                    v
-             Execution Report
+                 |
+                 v
+          Execution Events
+                 |
+                 v
+              history[]
+                 |
+                 v
+             recorder.py
+                 |
+                 v
+          Execution Report
 ```
 
 **`main.py`**
@@ -315,7 +327,7 @@ Processes the collected history and writes it into a readable text report.
 
 Most debugging approaches focus on breakpoints or manually inserted print statements.
 
-`sys.settrace()` provides a lower-level way to observe Python execution without requiring changes to the target script.
+`sys.settrace()` provides a way to observe Python execution without requiring changes to the target script.
 
 It exposes events such as:
 
@@ -326,13 +338,13 @@ It exposes events such as:
 
 This makes it possible to collect execution information automatically.
 
-### The trade-offs
+### The Trade-offs
 
 Tracing is useful, but it isn't free.
 
 - **Performance overhead:** Monitoring execution events adds work, especially when many lines execute.
 - **Memory usage:** Recording local variable snapshots can consume significant memory during large executions.
-- **Thread scope:** `sys.settrace()` in the current implementation tracks the executing thread, not every thread automatically.
+- **Thread scope:** The current implementation tracks the executing thread, not every thread automatically.
 - **Runtime-dependent coverage:** Files that never execute cannot produce execution history.
 
 These are important considerations when using execution tracing on larger projects.
@@ -368,9 +380,9 @@ OX-EXEC-T/
 
 ---
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=rect&height=2&color=8A63D2](https://capsule-render.vercel.app/api?type=rect\&height=2\&color=8A63D2)" width="65%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=8A63D2" width="65%" alt="">
 
 ### OX-CODEX
 
@@ -378,7 +390,7 @@ OX-EXEC-T/
 
 *Not just the output. The execution behind it.*
 
-[Repository](https://github.com/oxcodexx/OX-EXEC-T) · [Issues](https://github.com/oxcodexx/OX-EXEC-T/issues)
+<a href="https://github.com/oxcodexx/OX-EXEC-T">Repository</a> ·
+<a href="https://github.com/oxcodexx/OX-EXEC-T/issues">Issues</a>
 
-\</div>
-
+</div>
